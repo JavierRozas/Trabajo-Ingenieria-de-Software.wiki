@@ -9,10 +9,10 @@ TIU: U201716372
 Nombre: Javier Rozas Acurio
 TIU: U201711814
 
-Lopez Gonzalez, Maria Isabel @milg15		
+Lopez Gonzalez, Maria Isabel		
 TIU: u201724423
 
-Pereira Jacobs, Diego Andre @notfrost
+Pereira Jacobs, Diego Andre
 TIU: u201723546
 
 
