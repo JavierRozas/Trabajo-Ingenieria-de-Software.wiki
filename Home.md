@@ -27,8 +27,8 @@ Se requiere instaurar una nueva funcionalidad al software TinyUML, el software d
 
 ## 2. Ubicación de concepto
 Tras investigar el proyecto, se decidió emplear primero el método de invocación a la función “Jerarquía”, a su vez se depuró en Spring Tools Suite, esto se hizo para poder localizar las clases trascendentales y tras esto incorporar un diagrama en el software, el cual es de suma importancia para la funcionalidad que se implementará. JRipples fue una herramienta útil para estudiar la relación que las clases tenían entre sí dándonos la habilidad de manualmente explorar el proyecto.
-
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/1.png)
 ## 3. Análisis de Impacto
 Dado que la solicitud es puntualmente la adición de una función específica, se predijo una creación puntual, es decir, una implementación localizada con lo que se espera que tenga un impacto moderado.
-
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/2.png)
 
