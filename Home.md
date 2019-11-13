@@ -35,3 +35,10 @@ Dado que la solicitud es puntualmente la adición de una función específica, s
 
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/2.png)
 
+## 4. Prefactoring
+Para la implementación del requerimiento solicitado se debe, en primer lugar, localizar los archivos que controlen conceptos claves relacionados. En este caso, se indaga en el programa por el código encargado de:  
+* Administrar los botones que se muestran en la interfaz
+* Implementar funcionalidad a los botones creados.
+
+Las características antes mencionadas están parcialmente identificadas tras el proceso de búsqueda del concepto. 
+Para poder implementar la solución, se requiere de la inserción de un nuevo botón al toolbar de la aplicación, este tendrá la funcionalidad de poder analizar cualquier objeto y relaciones que estén presente en el área de trabajo de la aplicación, tras este análisis se nos retornará un archivo de formato “.txt” que contenga el código del elemento de diagrama previamente analizado; esto nos será útil para poder exportar nuestro diagrama en cualquier aplicación que sea de UML.
