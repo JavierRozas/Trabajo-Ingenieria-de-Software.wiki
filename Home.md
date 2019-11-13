@@ -42,3 +42,6 @@ Para la implementación del requerimiento solicitado se debe, en primer lugar, l
 
 Las características antes mencionadas están parcialmente identificadas tras el proceso de búsqueda del concepto. 
 Para poder implementar la solución, se requiere de la inserción de un nuevo botón al toolbar de la aplicación, este tendrá la funcionalidad de poder analizar cualquier objeto y relaciones que estén presente en el área de trabajo de la aplicación, tras este análisis se nos retornará un archivo de formato “.txt” que contenga el código del elemento de diagrama previamente analizado; esto nos será útil para poder exportar nuestro diagrama en cualquier aplicación que sea de UML.
+
+## 5. El proceso de aprendizaje
+En el siguiente diagrama se ilustran las clases revisadas y relacionadas a la solicitud en estudio. Se ha seguido la siguiente nomenclatura: Negro para clases no revisadas pero importantes, Azul para clases identificadas y estudiadas, Rojo para clases modificadas y Verde para las clases que se proyectan a agregar.
