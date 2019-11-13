@@ -33,5 +33,3 @@ Si el nombre del archivo tiene espacios, se colocaran "_" en lugar de los espaci
 - No se validan los archivos completamente, solo subir .java y .class
 - La posición por defecto aparece en la parte superior fuera del cuadro del diagrama
 - Se ignora el contenido del archivo.
-
-## Conclusión
