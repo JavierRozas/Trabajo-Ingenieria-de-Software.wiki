@@ -6,15 +6,12 @@
 El programa debera permitir subir un archivo y verificar que es valido .java o .class y luego creara una clase vacía con el nombre del archivo.
 
 ### Principales clases afectadas
-* `AddNodeCommand.java`: Se agrego la variable classParent para almacenar las clases a medida que se van creando en el diagrama.
-* `CreationHandler.java`: Se agrego a la función mousePressed() la variable classParent para luego ser enviada como parámetro a la función AddNodeCommand()
-* `DiagramEditor.java`: Classparent se crea para almacenar las clases en una lista. Se creo la función getClassParent() que retorna esta variable.
-* `ClassElement.java`: Se agregaron dos métodos getAttributes() y getMethods() para poder retornar los atributos y metodos en una clase
-* `MenuManager.java`: Se agrega la opción en el menu para poder crear estos archivos.
-* `AppFrame.java`: Se agrego el metodo createJava() para permitir crear un .java desde una clase existente. No maneja errores solo asume que esta en el fomato correcto. Tabien se modifico initSelectorMap() para que se muestre en el menu la opción de crear este archivo.
+* `CreationHandler.java`: Se agrega la función `createClass()` la cual dado un nombre permite crear una nueva clase en la posición 0,0
+* `MenuManager.java`: se agrega en `createFileMenu()` el botón para abrir el archivo
+* `AppFrame.java`: Se agrego la función ´createJClass()´ la cual permite abrir un archivo de tipo .java or .class y se agrega en ´initSelectorMap()´ la llamada a esta función.
 
 **Archivo modificado**
-* `tinyuml-captions.properties`: Se agrega el texto que se mostrara en el menu
+* `tinyuml-captions.properties`: Se modifico para poder visualizar el texto en la ventana "Create java class"
 
 ### Muestra de la implementación 
 Resuelto por fixed #7 
