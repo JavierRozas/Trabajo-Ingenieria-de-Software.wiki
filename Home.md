@@ -52,15 +52,21 @@ El diagrama anterior representa el modelo predicho para las modificaciones e inc
 
 ## 6. Actualización
 La adición de la nueva funcionalidad se tiene, por lo menos, tres partes: la declaración de un nuevo tipo de botón el cual se mostrará en la interfaz de la aplicación, la implementación de la funcionalidad que se requiere y finalmente la generación de un archivo de texto que contenga el código del diagrama para que este pueda ser exportado; para la declaración del nuevo botón se necesitará la creación de un nuevo ícono y brindar la ruta en el que este se encuentre, además de habilitarlo para que pueda ser llamado por las funciones previamente declaradas.
-* Para permitir que el botón se muestre y se le puedan implementar funciones se modificó la clase EditorCommandDispatcher en la cual se insertó dentro de la clase initSelectorMap un nuevo SelectorMap con la función put, este SelectorMap fue nombrado como “CODE”, tras esto se podrá trabajar con nuestro nuevo botón.
 
+* Para permitir que el botón se muestre y se le puedan implementar funciones se modificó la clase EditorCommandDispatcher en la cual se insertó dentro de la clase initSelectorMap un nuevo SelectorMap con la función put, este SelectorMap fue nombrado como “CODE”, tras esto se podrá trabajar con nuestro nuevo botón.
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/4.png)
 
 * Para la declaración de un nuevo botón dentro de la gama de botones que presentaba el proyecto se intervino en la clase ItemLoader; en primer lugar declaramos el tipo de ícono “CODE” dentro de la clase IconType, posteriormente se suministró la ruta en dónde se encuentra el ícono del nuevo botón con la función “put” para que se pueda trabajar con este ícono en la clase StaticStructureEditorToolbarManager, tras este paso nuestro botón creado en el paso anterior ya puede ser mostrado mediante su propio ícono.
-
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/5.png)
 
 * Para la adición de un nuevo botón en la interfaz de nuestra aplicación se intervino en la clase StaticStructureEditorToolbarManager y por medio de la función createToggleButton se creó el botón que ejecutará la funcionalidad que posteriormente se implementará; luego de esto se hizo un llamado a la función add para que el botón pueda ser mostrado en el toolbar de la interfaz.
-
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/6.png)
 
+## 7. Postfactoring
+
+## 8. Conclusión
+
+## 9. Fuentes
+Se utilizó la última versión de la documentación de:
+* Java 
+* TinyUML
