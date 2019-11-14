@@ -64,6 +64,21 @@ La adición de la nueva funcionalidad se tiene, por lo menos, tres partes: la de
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/6.png)
 
 ## 7. Postfactoring
+Descripción de la funcionalidad
+Luego de indicar que se desea crear el código partiendo desde el diagrama. Generar un archivo por cada clase en el diagrama y guardarlo en una carpeta con el nombre del Diagrama de clases. Cada archivo tendrá el formato siguiente formato mostrando sus atributos y métodos.
+_public class _nombre de clase_ {_
+    _private tipo atributo;_
+    _private tipo atributo;_
+
+    _public tipo metodo(parametros...){_
+
+    _}_
+    _private tipo metodo(parametros...){_
+
+    _}_
+_}_
+
+
 
 ## 8. Conclusión
 
