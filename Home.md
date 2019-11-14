@@ -92,13 +92,13 @@ Archivo modificado
 Muestra de la implementación
 
 Se han creado las siguiente clases:
-![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/7.png)
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/07.png)
 
 El botón que se agregó para crear las clases es el siguiente:
-![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/8.png)
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/08.png)
 
 Al hacer clic se crean los archivos .java en la misma carpeta donde se ejecuta el código. Estos 5 archivos se han creado
-![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/9.png)
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/09.png)
 
 
 Los códigos creados son los siguientes: Book.java
