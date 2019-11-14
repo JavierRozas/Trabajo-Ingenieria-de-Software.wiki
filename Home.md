@@ -66,21 +66,96 @@ La adición de la nueva funcionalidad se tiene, por lo menos, tres partes: la de
 ## 7. Postfactoring
 Descripción de la funcionalidad
 Luego de indicar que se desea crear el código partiendo desde el diagrama. Generar un archivo por cada clase en el diagrama y guardarlo en una carpeta con el nombre del Diagrama de clases. Cada archivo tendrá el formato siguiente formato mostrando sus atributos y métodos.
+
 _public class _nombre de clase_ {_
     _private tipo atributo;_
     _private tipo atributo;_
-
     _public tipo metodo(parametros...){_
-
     _}_
     _private tipo metodo(parametros...){_
-
     _}_
 _}_
 
+Los atributos siempre serán privados y los métodos serán públicos o privados dependiendo si cuentan con un + o - al principio en el diagrama.
 
+Principales clases afectadas
+* AddNodeCommand.java: Se agregó la variable classParent para almacenar las clases a medida que se van creando en el diagrama.
+* CreationHandler.java: Se agrego a la función mousePressed() la variable classParent para luego ser enviada como parámetro a la función AddNodeCommand()
+* DiagramEditor.java: Classparent se crea para almacenar las clases en una lista. Se creo la función getClassParent() que retorna esta variable.
+* ClassElement.java: Se agregaron dos métodos getAttributes() y getMethods() para poder retornar los atributos y métodos en una clase
+* MenuManager.java: Se agrega la opción en el menú para poder crear estos archivos.
+* AppFrame.java: Se agrego el metodo createJava() para permitir crear un .java desde una clase existente. No maneja errores solo asume que está en el formato correcto. También se modificó initSelectorMap() para que se muestre en el menú la opción de crear este archivo.
+
+Archivo modificado
+* tinyuml-captions.properties: Se agrega el texto que se mostrará en el menú
+
+Muestra de la implementación
+
+Se han creado las siguiente clases:
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/7.png)
+
+El botón que se agregó para crear las clases es el siguiente:
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/8.png)
+
+Al hacer clic se crean los archivos .java en la misma carpeta donde se ejecuta el código. Estos 5 archivos se han creado
+![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/9.png)
+
+
+Los códigos creados son los siguientes: Book.java
+
+_public class Book{_
+	_private String name ;_
+	_private double price ;_
+	_public String getName() { }_
+	_public void setName(String name) { }_
+	_public void setPrice(double price) { }_
+	_public double getPrice() { }_
+_};_
+
+Example.java
+
+_public class Example{_
+	_private Type attribute ;_
+	_private void privado() { }_
+	_public int publico() { }_
+_};_
+
+Shape.java
+
+_public class Shape{_
+	_private String color ;_
+	_public double getArea() { }_
+	_public String toString() { }_
+_};_
+
+Person.java
+
+_public class Person{_
+	_private String name ;_
+	_private int edad ;_
+        _public String getName() { }_
+	_public int getEdad() { }_
+	_private void getOlder() { }_
+_};_
+
+My Class.java
+
+_public class My_Class{_
+	_private Type attribute ;_
+	_public int method(int n) { }_
+	_public void example(Shape s) { }_
+_};_
+
+Algunas limitaciones en la funcionalidad
+* Solo funciona con nuevas clases creadas no con archivos creados anteriormente.
+* No se a probado cuando se eliminan las clases, no se maneja ese caso.
+* No se validan casos de archivos previamente existentes.
+* Si no se sigue el formato en la creación del diagrama pueden ocurrir errores.
 
 ## 8. Conclusión
+Para implementar esta funcionalidad nos enfocamos en agregar cuatro partes importantes al programa: El botón que permite que ocurra la funcionalidad, la solicitud del archivo, la creación de archivos y la creación de clases. Para ello se modificaron las clases encargadas de en diseñar el menú y se le agregaron nuevas características que permiten realizar estas nuevas funcionalidades. 
+Primero, la implementación de las funciones que permiten crear el archivo .java a partir de un diagrama se logró completar exitosamente. Esto gracias a la evaluación y uso de distintas clases preexistentes en el sistema (AppFrame, MenuManager, AddNodeCommmand, entre otras). Dentro de estas clases se agregaron pequeñas funciones que permiten almacenar cada una de las clases creadas y luego de llamar al trigger en el programa crear un archivo .java siguiendo una plantilla para cada una de las clases.
+Segundo, se logró implementar, de manera básica, la creación de una clase, en el diagrama, a partir de un archivo .java o .class. No se cuenta con la funcionalidad completa, pues, no se evalúa el contenido del archivo ya que debido a la limitante del tiempo no se logró evaluar y validar cada caso posible al momento de extraer los atributos y métodos de la clase.
 
 ## 9. Fuentes
 Se utilizó la última versión de la documentación de:
