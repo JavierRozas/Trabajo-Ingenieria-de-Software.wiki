@@ -98,7 +98,9 @@ El botón que se agregó para crear las clases es el siguiente:
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/08.png)
 
 Al hacer clic se crean los archivos .java en la misma carpeta donde se ejecuta el código. Estos 5 archivos se han creado
+
 ![](https://github.com/JavierRozas/Trabajo-Ingenieria-de-Software/blob/master/09.png)
+
 
 
 Los códigos creados son los siguientes: Book.java
