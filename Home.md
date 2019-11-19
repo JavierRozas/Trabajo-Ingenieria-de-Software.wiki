@@ -3,8 +3,12 @@
 Nombre: Abraham Alvarez Crespo
 TIU: U201712106
 
+@AbrahamG20
+
 Nombre: Arian Manuel Yturrizaga Aguirre
 TIU: U201716372
+
+
 
 Nombre: Javier Rozas Acurio
 TIU: U201711814
