@@ -8,17 +8,22 @@ TIU: U201712106
 Nombre: Arian Manuel Yturrizaga Aguirre
 TIU: U201716372
 
-
+@arian10y
 
 Nombre: Javier Rozas Acurio
 TIU: U201711814
 
+@JavierRozas
+
 Lopez Gonzalez, Maria Isabel		
 TIU: u201724423
+
+@milg15
 
 Pereira Jacobs, Diego Andre
 TIU: u201723546
 
+@notFrost
 
 Proyecto: Mantenimiento y Extensión de TinyUML
 Fecha: 27/10/2019
